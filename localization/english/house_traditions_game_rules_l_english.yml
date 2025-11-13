@@ -1,0 +1,12 @@
+﻿l_english:
+ game_rule_category_agot_house_traditions: "#P AGOT - House Traditions Patch#!"
+ rule_agot_house_trad_cadet_branch_ai_consider_traditions:0 "#P House Traditions:#! AI Cadet Branches"
+ setting_agot_house_trad_cadet_branch_ai_consider_traditions_enabled:0 "Enabled"
+ setting_agot_house_trad_cadet_branch_ai_consider_traditions_enabled_desc:0 "AI will consider house tradition before creating cadet branches"
+ setting_agot_house_trad_cadet_branch_ai_consider_traditions_disabled:0 "Disabled"
+ setting_agot_house_trad_cadet_branch_ai_consider_traditions_disabled_desc:0 "Default AGOT behavior"
+ rule_agot_house_trad_marriage_compatibility:0 "#P House Traditions:#! Marriage Compatibility"
+ setting_agot_house_trad_marriage_compatibility_enabled:0 "Enabled"
+ setting_agot_house_trad_marriage_compatibility_enabled_desc:0 "House traditions will influence marriage acceptance between houses"
+ setting_agot_house_trad_marriage_compatibility_disabled:0 "Disabled"
+ setting_agot_house_trad_marriage_compatibility_disabled_desc:0 "Default AGOT behavior"

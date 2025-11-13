@@ -1,0 +1,9 @@
+agot_may_designate_prowess_traits = {
+	can_be_combatant_based_on_gender_trigger = { ARMY_OWNER = $ARMY_OWNER$ }
+	NOT = {
+		$ARMY_OWNER$.house ?= { has_house_modifier = trad_valor }
+		has_character_flag = parent_approved_weapon_training
+		has_character_flag = training_weapons_in_secret
+		has_character_flag = seen_battle
+	}
+}

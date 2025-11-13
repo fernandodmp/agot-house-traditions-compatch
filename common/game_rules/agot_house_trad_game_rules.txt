@@ -1,0 +1,21 @@
+﻿agot_house_trad_cadet_branch_ai_consider_traditions = {
+	categories = {
+		agot_house_traditions ai tweaks
+	}
+
+	default = agot_house_trad_cadet_branch_ai_consider_traditions_enabled
+
+	agot_house_trad_cadet_branch_ai_consider_traditions_enabled = {}
+	agot_house_trad_cadet_branch_ai_consider_traditions_disabled = {}
+}
+
+agot_house_trad_marriage_compatibility = {
+	categories = {
+		agot_house_traditions tweaks 
+	}
+
+	default = agot_house_trad_marriage_compatibility_enabled
+
+	agot_house_trad_marriage_compatibility_enabled = {}
+	agot_house_trad_marriage_compatibility_disabled = {}
+}
